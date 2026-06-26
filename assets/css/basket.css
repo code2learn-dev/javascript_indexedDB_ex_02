@@ -1,0 +1,63 @@
+.basket-container {
+    min-height: 10rem;
+    border: 1px solid #aaa;
+    border-radius: .4rem;
+    box-shadow: 0 0 2rem -.5rem #ccc;
+    padding: .4rem;
+    margin-top: 1rem;
+}
+
+.table tbody tr td {
+    height: 4rem;
+    line-height: 4rem;
+}
+
+.basket-summary {
+    padding: 1.2rem; 
+}
+
+p.total {
+    height: 3rem;
+    line-height: 3rem !important;
+    font: bold 1rem 'tahoma';
+    background-color: #03c4ff;
+    color: #fff;
+    border-radius: .3rem;
+    border: 1px solid #004c52;
+    box-shadow: 0 0 2rem -.6rem #00bee0;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+p.tax {
+    height: 3rem;
+    line-height: 3rem !important;
+    font: normal 1rem 'tahoma';
+    text-align: center;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #004c52;
+    border-radius: .3rem;
+}
+.payment-link {
+    display: block;
+    height: 3rem;
+    line-height: 3rem !important;
+    background-color: #0056b8;
+    box-shadow: 0 .6rem 1.6rem -.6rem #003f88;
+    color: #fff;
+    font: bold 1rem 'tahoma';
+    border-radius: .3rem;
+    border-radius: .3rem;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+.shopping-link {
+     background-color: #5da300;
+    box-shadow: 0 .5rem 1.6rem -.6rem #3b6800;
+    margin-bottom: 1rem;
+}
+
+td > button.btn {
+    margin-top: 1rem;
+}

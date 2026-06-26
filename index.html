@@ -1,0 +1,104 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript IndexedDB</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="container">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Add Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="basket.html">Basket</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Digishop</a>
+                        </li>
+                    </ul>
+                </div>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-primary" type="submit">Search</button>
+                </form>
+            </div>
+        </nav>
+    </header>
+    <main class="container">
+        <h1 class="alert alert-primary">Welcome to the DigiShop</h1>
+        <section class="row body-list">
+            <aside class="col-md-9" id="products-list-aside">
+                <div class="loading">
+                    <img src="assets/images/loader (3).gif" alt="loading...">
+                </div>
+                <section class="row product-container">
+                    <aside class="col-md-3 aside-col">
+                        <img src="assets/images/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png" class="product-image"
+                            alt="product title">
+                    </aside>
+                    <aside class="col-md-9">
+                        <div class="product-body">
+                            <h2 class="product-title">Mens Casual Premium Slim Fit T-Shirts</h2>
+                            <p>
+                                Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light
+                                weight & soft fabric for breathable and comfortable wearing.
+                            </p>
+                            <div class="labels">
+                                <span class="alert alert-primary">category: men's clothing</span>
+                                <span class="alert alert-warning">rate: 4.2 of 259 vote</span>
+                            </div>
+                            <div class="price-segment">
+                                <p class="product-price">$ 109.95</p>
+                                <a href="basket.html?id=1" title="add to basket" class="btn btn-primary">Add To
+                                    Basket</a>
+                            </div>
+                        </div>
+                    </aside>
+                </section>
+            </aside>
+            <aside class="col-md-3 off-products">
+                <h2 class="alert alert-success text-center off-aside-title">50% Off Products</h2>
+                <section class="new-product-container">
+                    <img src="assets/images/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png" alt="picture image">
+                    <div class="np-body">
+                        <h4>Product Title</h4>
+                        <p class="np-price">$ 109</p>
+                        <a href="" title="product title" class="np-off-price">Pay Just $ 75</a>
+                    </div>
+                </section>
+                <section class="new-product-container">
+                    <img src="assets/images/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png" alt="picture image">
+                    <div class="np-body">
+                        <h4>Product Title</h4>
+                        <p class="np-price">$ 109</p>
+                        <a href="" title="product title" class="np-off-price">Pay Just $ 75</a>
+                    </div>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <script src="products-script.js"></script>
+</body>
+
+</html>

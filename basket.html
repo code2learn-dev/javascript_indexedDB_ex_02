@@ -1,0 +1,76 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basket</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/basket.css">
+</head>
+<body>
+     <header class="container">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Navbar</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Add Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="basket.html">Basket</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Digishop</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container">
+        <h1 class="alert alert-primary">Basket</h1>
+        <section class="row">
+            <aside class="col-md-9">
+                <section class="basket-container">
+                    <table class="table table-responsive table-striped">
+                        <thead>
+                            <tr>
+                                <td>#</td>
+                                <td>Product Title</td>
+                                <td>Price</td>
+                                <td>Count</td>
+                                <td>Sum</td>
+                                <td>Op</td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+                        </tbody>
+                    </table>
+                </section>              
+            </aside>
+            <aside class="col-md-3">
+                <section class="basket-container basket-summary">
+                    <p class="tax">Total basket: $ 124.23</p>
+                    <p class="tax">Tax 10% : $ 12.4</p>
+                    <p class="total">Total Payment: $ 146.7</p>
+                    <a href="#" class="payment-link">CheckOut</a>
+                    <a href="/" class="payment-link shopping-link">Continue Shopping</a>
+                </section>
+            </aside>
+        </section>
+    </main>
+    <script src="basket.js"></script>
+</body>
+</html>
